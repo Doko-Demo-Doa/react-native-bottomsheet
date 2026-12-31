@@ -3,7 +3,7 @@ name: Build and publish react-native-bottomsheet to NPM
 on:
   push:
     branches:
-      - master
+      - main
 
 permissions:
   id-token: write # Required for OIDC

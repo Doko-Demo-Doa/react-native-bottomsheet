@@ -32,7 +32,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - uses: ./.github/actions/setup
-      - run: pnpm test -- --maxWorkers=2 --coverage
+      - run: pnpm test --maxWorkers=2 --coverage
 
   build:
     runs-on: ubuntu-latest
