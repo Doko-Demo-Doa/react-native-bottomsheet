@@ -1,13 +1,46 @@
 {
   "name": "react-native-bottomsheet",
   "version": "2.9.0",
+  "packageManager": "pnpm@12.31.0",
   "description": "True Cross-platform ActionSheet for Android and iOS",
-  "main": "index.js",
-  "typings": "index.d.ts",
+  "source": "./src/index.ts",
+  "main": "./lib/commonjs/index.js",
+  "module": "./lib/module/index.js",
+  "types": "./lib/typescript/module/src/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./lib/typescript/module/src/index.d.ts",
+        "default": "./lib/module/index.js"
+      },
+      "require": {
+        "types": "./lib/typescript/commonjs/src/index.d.ts",
+        "default": "./lib/commonjs/index.js"
+      }
+    },
+    "./types": "./lib/typescript/module/src/index.d.ts",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "lib",
+    "android",
+    "react-native.config.js",
+    "!android/build",
+    "!android/gradle",
+    "!android/gradlew",
+    "!android/gradlew.bat",
+    "!android/local.properties",
+    "!**/__tests__",
+    "!**/__fixtures__",
+    "!**/__mocks__",
+    "!**/.*"
+  ],
   "keywords": [
     "react",
     "react-native",
     "bottomsheet",
+    "actionsheet",
     "android",
     "ios"
   ],
@@ -15,17 +48,85 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https@github.com:Clip-sub/react-native-bottomsheet.git"
+    "url": "git+https://github.com/Doko-Demo-Doa/react-native-bottomsheet.git"
   },
+  "bugs": {
+    "url": "https://github.com/Doko-Demo-Doa/react-native-bottomsheet/issues"
+  },
+  "homepage": "https://github.com/Doko-Demo-Doa/react-native-bottomsheet#readme",
   "scripts": {
-    "deploy": "yarn build && npm publish",
-    "clean": "rm -rf dist .rts2_*"
+    "build": "bob build",
+    "prepare": "bob build",
+    "typecheck": "tsc --noEmit",
+    "lint": "oxlint .",
+    "format": "oxfmt \"**/*.{js,ts,tsx}\"",
+    "format:check": "oxfmt --check \"**/*.{js,ts,tsx}\"",
+    "test": "jest",
+    "clean": "rm -rf lib android/build android/generated"
   },
   "devDependencies": {
-    "metro-react-native-babel-preset": "^0.71.0"
+    "@react-native-community/cli": "^21.1.2",
+    "@react-native/community-cli-plugin": "0.89.1",
+    "@react-native/jest-preset": "0.89.1",
+    "@types/jest": "^30.0.0",
+    "@types/react": "^19.0.0",
+    "babel-jest": "^30.0.0",
+    "jest": "^30.5.2",
+    "oxfmt": "^0.85.0",
+    "oxlint": "^1.100.0",
+    "react": "19.3.1",
+    "react-native": "0.89.1",
+    "react-native-builder-bob": "^0.44.2",
+    "typescript": "^7.1.2"
   },
   "peerDependencies": {
-    "react": ">=16",
-    "react-native": "^0.71.0"
+    "react": "*",
+    "react-native": "*"
+  },
+  "jest": {
+    "preset": "@react-native/jest-preset",
+    "transform": {
+      "^.+\\.(js|jsx|ts|tsx)$": "babel-jest"
+    },
+    "transformIgnorePatterns": [],
+    "modulePathIgnorePatterns": [
+      "<rootDir>/lib/"
+    ]
+  },
+  "react-native-builder-bob": {
+    "source": "src",
+    "output": "lib",
+    "targets": [
+      "codegen",
+      [
+        "commonjs",
+        {
+          "esm": true
+        }
+      ],
+      [
+        "module",
+        {
+          "esm": true
+        }
+      ],
+      [
+        "typescript",
+        {
+          "project": "tsconfig.build.json"
+        }
+      ]
+    ]
+  },
+  "codegenConfig": {
+    "name": "RNBottomSheetSpec",
+    "type": "modules",
+    "jsSrcsDir": "src",
+    "outputDir": {
+      "android": "android/generated"
+    },
+    "android": {
+      "javaPackageName": "com.clipsub.rnbottomsheet"
+    }
   }
 }

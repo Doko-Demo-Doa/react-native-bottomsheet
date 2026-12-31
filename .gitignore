@@ -24,10 +24,14 @@ project.xcworkspace
 
 # Android/IJ
 #
-*.iml
-.idea
+.classpath
+.cxx
 .gradle
+.idea
+.project
+.settings
 local.properties
+*.iml
 
 # node.js
 #
@@ -45,5 +49,8 @@ android/keystores/debug.keystore
 .rts2_cache_esm
 .rts2_cache_umd
 dist
+lib/
+coverage/
+android/generated/
 yarn.lock
 package-lock.json
