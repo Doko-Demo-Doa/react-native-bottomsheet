@@ -1,0 +1,30 @@
+{
+  "name": "react-native-bottomsheet-example",
+  "version": "1.0.0",
+  "private": true,
+  "main": "index.js",
+  "scripts": {
+    "start": "expo start --dev-client",
+    "android": "expo run:android",
+    "ios": "expo run:ios",
+    "build:android": "([ -f android/gradlew ] || expo prebuild --platform android --no-install) && cd android && ./gradlew :app:assembleDebug",
+    "build:ios": "([ -f ios/Podfile ] || expo prebuild --platform ios --no-install) && cd ios && pod install && xcodebuild -workspace ReactNativeBottomSheetExample.xcworkspace -scheme ReactNativeBottomSheetExample -configuration Debug -sdk iphonesimulator CODE_SIGNING_ALLOWED=NO build",
+    "typecheck": "tsc --noEmit",
+    "lint": "oxlint ."
+  },
+  "dependencies": {
+    "expo": "^59.0.7",
+    "expo-status-bar": "~59.0.0",
+    "react": "19.3.1",
+    "react-native": "0.89.1",
+    "react-native-bottomsheet": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "expo-dev-client": "~59.0.4",
+    "oxlint": "^1.100.0",
+    "react-native-builder-bob": "^0.44.2",
+    "react-native-monorepo-config": "^0.4.0",
+    "typescript": "^7.1.2"
+  }
+}

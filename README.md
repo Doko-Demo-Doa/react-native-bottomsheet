@@ -1,6 +1,6 @@
 # react-native-bottomsheet
 
-A cross-platform ActionSheet library for both iOS and Android. Uses the native `ActionSheetIOS` on iOS and [soarcn BottomSheet](https://github.com/soarcn/BottomSheet) on Android, with support for both Old Architecture and React Native's New Architecture (Turbo Modules).
+A cross-platform ActionSheet library for both iOS and Android. Uses the native `ActionSheetIOS` on iOS and Material Components `BottomSheetDialog` on Android, with support for both Old Architecture and React Native's New Architecture (Turbo Modules).
 
 > Note: On Android, the `message` property is not available. Instead, use the `dark` option to enable Dark Mode.
 

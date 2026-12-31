@@ -1,0 +1,11 @@
+{
+  "extends": "../tsconfig",
+  "compilerOptions": {
+    "rootDir": "..",
+    "types": [],
+    "paths": {
+      "react-native-bottomsheet": ["../src/index"]
+    }
+  },
+  "include": ["src", "index.js"]
+}

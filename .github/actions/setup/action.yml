@@ -21,7 +21,7 @@ runs:
         path: |
           ~/.pnpm-store
           **/node_modules
-        key: ${{ runner.os }}-pnpm-${{ hashFiles('pnpm-lock.yaml') }}-${{ hashFiles('package.json') }}
+        key: ${{ runner.os }}-pnpm-${{ hashFiles('pnpm-lock.yaml') }}-${{ hashFiles('**/package.json', '!node_modules/**') }}
         restore-keys: |
           ${{ runner.os }}-pnpm-${{ hashFiles('pnpm-lock.yaml') }}
           ${{ runner.os }}-pnpm-

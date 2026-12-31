@@ -45,6 +45,9 @@ android/app/libs
 android/keystores/debug.keystore
 
 .cache
+.expo/
+example/android/
+example/ios/
 .rts2_cache_cjs
 .rts2_cache_esm
 .rts2_cache_umd

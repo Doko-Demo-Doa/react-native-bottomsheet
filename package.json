@@ -57,6 +57,7 @@
   "scripts": {
     "build": "bob build",
     "prepare": "bob build",
+    "example": "pnpm --filter react-native-bottomsheet-example",
     "typecheck": "tsc --noEmit",
     "lint": "oxlint .",
     "format": "oxfmt \"**/*.{js,ts,tsx}\"",

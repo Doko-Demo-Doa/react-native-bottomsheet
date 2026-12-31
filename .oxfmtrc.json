@@ -7,5 +7,5 @@
   "useTabs": false,
   "printWidth": 80,
   "sortPackageJson": false,
-  "ignorePatterns": ["**/coverage/**", "lib/**", "android/**"]
+  "ignorePatterns": ["**/coverage/**", "lib/**", "android/**", "example/android/**", "example/ios/**", "example/.expo/**"]
 }
