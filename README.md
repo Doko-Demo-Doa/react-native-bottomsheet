@@ -14,6 +14,8 @@ If this project helps you, consider buying me a pizza 🍕
 
 [!["Buy Me A Coffee"](https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png)](https://www.buymeacoffee.com/dokodemodoa)
 
+![bottomsheet-thumb](https://raw.githubusercontent.com/Doko-Demo-Doa/react-native-bottomsheet/master/thumb.jpg)
+
 ![bottomsheet](https://raw.githubusercontent.com/Doko-Demo-Doa/react-native-bottomsheet/master/image-demo.png)
 
 ---
