@@ -1,6 +1,6 @@
 {
   "name": "react-native-bottomsheet",
-  "version": "3.0.0",
+  "version": "3.0.1",
   "packageManager": "pnpm@12.31.0",
   "description": "True Cross-platform ActionSheet for Android and iOS",
   "source": "./src/index.ts",
