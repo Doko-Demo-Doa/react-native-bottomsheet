@@ -1,6 +1,37 @@
-docs
-example
-.rts*
-todo.txt
+# Development & CI
+.github/
+.vscode/
+.idea/
+.DS_Store
+
+# Example app & docs
+example/
+docs/
 image-demo.png
-android/generated
+thumb.jpg
+
+# Config & lockfiles
+.oxlintrc.json
+.oxfmtrc.json
+babel.config.js
+tsconfig.json
+tsconfig.build.json
+pnpm-workspace.yaml
+pnpm-lock.yaml
+
+# Tests & coverage
+coverage/
+**/__tests__/
+**/__fixtures__/
+**/__mocks__/
+
+# Native build & generated artifacts
+android/build/
+android/generated/
+android/.gradle/
+android/gradle/
+android/gradlew
+android/gradlew.bat
+android/local.properties
+*.iml
+*.tgz

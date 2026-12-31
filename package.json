@@ -27,6 +27,7 @@
     "android",
     "react-native.config.js",
     "!android/build",
+    "!android/generated",
     "!android/gradle",
     "!android/gradlew",
     "!android/gradlew.bat",
